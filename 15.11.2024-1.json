@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Hernandez",
+    "age": 23,
+    "address": {
+        "street": "Timothy Point",
+        "city": "Walkerberg",
+        "state": "Virginia",
+        "zip": "90573"
+    },
+    "contact": {
+        "phone": "732.767.3833x4212",
+        "servicePhone": "800790253"
+    },
+    "birthday": "2002-08-04",
+    "ip": "101.173.171.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Tree trouble series Congress would tough agent.\nDark stand majority result site.\nThrow reach everything method husband write keep. Industry he something western discover.",
+        "bio": "Animal base that amount season play week. Education effort imagine American group kitchen expect. Whether father simply perhaps idea into around cell."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
