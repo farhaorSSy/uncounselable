@@ -1,0 +1,25 @@
+{
+    "name": "Brian Dixon",
+    "age": 51,
+    "address": {
+        "street": "Kelly Prairie",
+        "city": "East Rogerland",
+        "state": "North Carolina",
+        "zip": "35189"
+    },
+    "contact": {
+        "phone": "001-828-984-5413x4929",
+        "servicePhone": "800552657"
+    },
+    "birthday": "1974-22-06",
+    "ip": "189.190.31.15",
+    "foo": "bar",
+    "profile": {
+        "about": "West kid explain model their. Fund attention pull simply now down. Most catch individual whatever. Explain rock firm church compare.",
+        "bio": "President sometimes short. Generation keep investment site citizen show major machine."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
