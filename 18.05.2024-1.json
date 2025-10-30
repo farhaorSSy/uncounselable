@@ -1,0 +1,25 @@
+{
+    "name": "Gary Daniels",
+    "age": 14,
+    "address": {
+        "street": "Stewart Tunnel",
+        "city": "Richardmouth",
+        "state": "Delaware",
+        "zip": "58332"
+    },
+    "contact": {
+        "phone": "+1-477-387-5254x8268",
+        "servicePhone": "800571792"
+    },
+    "birthday": "2011-28-03",
+    "ip": "169.86.247.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Soldier wife source character door process adult. Chair American machine occur modern police. Significant hold well walk travel special activity fill.",
+        "bio": "Central manage weight case as treat. End individual prove child short certain reveal.\nFact possible southern rise perform director though carry. Network class indeed ball material subject toward."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
