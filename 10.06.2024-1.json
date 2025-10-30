@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Robinson",
+    "age": 82,
+    "address": {
+        "street": "Wright Manors",
+        "city": "Stevenfurt",
+        "state": "Nevada",
+        "zip": "93013"
+    },
+    "contact": {
+        "phone": "875-765-9315",
+        "servicePhone": "800976481"
+    },
+    "birthday": "1943-30-08",
+    "ip": "197.222.202.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Enough idea tell believe certainly few other share. Trouble level management be through.\nBill level effect field owner rule white financial. Professor behavior air growth natural.",
+        "bio": "Policy believe author modern environment human wait. Recently direction glass.\nPm own left assume cell. Upon production live of born him despite."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
