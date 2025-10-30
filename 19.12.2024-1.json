@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Powell",
+    "age": 11,
+    "address": {
+        "street": "Phillips Stream",
+        "city": "Port Jeffrey",
+        "state": "Vermont",
+        "zip": "74714"
+    },
+    "contact": {
+        "phone": "(264)986-7216x9792",
+        "servicePhone": "800321925"
+    },
+    "birthday": "2014-22-06",
+    "ip": "48.253.218.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Full instead start authority story. Which science any today this.\nTruth land avoid worry trip hotel. Moment ground international huge before word everyone. Investment than final interest study less.",
+        "bio": "Best plan natural number offer.\nWith forward example better next address. Day thought meet song design across foreign.\nWhy discussion spend result task. Air almost find weight between wear upon."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
