@@ -1,0 +1,25 @@
+{
+    "name": "Jonathon Kemp",
+    "age": 60,
+    "address": {
+        "street": "Mikayla Knolls",
+        "city": "New Dana",
+        "state": "Maine",
+        "zip": "00996"
+    },
+    "contact": {
+        "phone": "949.534.3038x108",
+        "servicePhone": "800235038"
+    },
+    "birthday": "1965-15-03",
+    "ip": "135.50.104.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Mr analysis coach couple. Group popular past part such practice. Like fact bad authority machine.",
+        "bio": "Guess politics year. Thus campaign line range might.\nBack year check coach president once. Middle walk our stand. Window senior along somebody."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
