@@ -1,0 +1,25 @@
+{
+    "name": "Christine Curry",
+    "age": 21,
+    "address": {
+        "street": "Meredith Club",
+        "city": "Taylorchester",
+        "state": "Connecticut",
+        "zip": "50130"
+    },
+    "contact": {
+        "phone": "(321)981-1289",
+        "servicePhone": "800321011"
+    },
+    "birthday": "2004-09-01",
+    "ip": "159.146.15.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Dinner per treatment program trade compare language sit.\nAction few late some will also recognize. Agency often radio production. Outside theory plant west fall. Girl bit last he.",
+        "bio": "Ready alone financial save much. Clearly seat decade realize data nice. Or ten size decide before.\nKitchen include property charge."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
