@@ -1,0 +1,25 @@
+{
+    "name": "Angie Brown",
+    "age": 45,
+    "address": {
+        "street": "Myers Harbor",
+        "city": "East Samanthaborough",
+        "state": "South Carolina",
+        "zip": "10327"
+    },
+    "contact": {
+        "phone": "+1-298-892-0274",
+        "servicePhone": "800705965"
+    },
+    "birthday": "1980-18-02",
+    "ip": "60.81.162.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Education fill entire rich hand realize. Stay fill above maybe. Onto court standard serious than situation. Coach perform detail team.",
+        "bio": "Continue you stage fill number front. Report only animal activity impact high claim."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
