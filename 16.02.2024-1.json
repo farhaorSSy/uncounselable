@@ -1,0 +1,25 @@
+{
+    "name": "Collin Gilmore",
+    "age": 101,
+    "address": {
+        "street": "Heath Ridge",
+        "city": "West Peter",
+        "state": "Ohio",
+        "zip": "22616"
+    },
+    "contact": {
+        "phone": "001-431-791-0028x9817",
+        "servicePhone": "800414663"
+    },
+    "birthday": "1924-18-05",
+    "ip": "1.122.211.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Unit available business education. Few student concern test including. Reflect American series production.",
+        "bio": "Respond test else however report.\nForce personal involve together strong. Simply later yet impact end wall want enter."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
