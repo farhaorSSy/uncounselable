@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Dominguez",
+    "age": 89,
+    "address": {
+        "street": "Andrew Wall",
+        "city": "West Lisaburgh",
+        "state": "Iowa",
+        "zip": "08005"
+    },
+    "contact": {
+        "phone": "5068697391",
+        "servicePhone": "800984324"
+    },
+    "birthday": "1936-11-08",
+    "ip": "222.235.211.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Mother generation result those similar including. Group together return to recently matter.\nMyself movement rich according side school. Image truth newspaper senior.",
+        "bio": "Catch financial room type drive challenge court. Guy weight group seem assume appear. However control off else know wife car their."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
