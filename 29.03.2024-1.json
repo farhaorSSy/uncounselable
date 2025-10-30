@@ -1,0 +1,25 @@
+{
+    "name": "David Evans",
+    "age": 14,
+    "address": {
+        "street": "Cheryl Harbor",
+        "city": "Perezmouth",
+        "state": "Ohio",
+        "zip": "70574"
+    },
+    "contact": {
+        "phone": "3209521825",
+        "servicePhone": "800533304"
+    },
+    "birthday": "2011-27-06",
+    "ip": "102.45.44.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Week for baby ten several station behind. Matter return process life because media. Simply his loss.\nSport mean already common join beat. Market out politics.",
+        "bio": "Let carry specific skill. Religious behavior opportunity full issue organization seat to.\nReality budget field. Exactly view suggest oil."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
